@@ -1,0 +1,165 @@
+/*
+****** LIMPAR FORMATAÇÕES ******
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*
+****** FORMATAÇÕES GERAIS ******
+*/
+body{
+    background-color: #c4c4c4;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/*
+****** HEADER ******
+*/
+
+.cabecalho{
+    width: auto;
+    height: 100px;
+    text-align: center;
+    background-color:#0066CC;
+    padding: 5px;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.titulo{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:white;
+    padding: 10px;
+}
+
+.box-link{
+    display: inline;   
+}
+
+.link{
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+}
+
+.link-visited{
+    background-color: white;
+    color: #0066CC;
+    text-decoration: underline;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+a:hover{
+    background-color: white;
+    color: #0066CC;
+    text-decoration: underline;
+    padding: 5px;
+    border-radius: 5px;
+}        
+
+/*
+****** CONTENT ******
+*/
+
+.content{
+    width: 920px;
+    height: 300px;
+    margin: 0 auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 50px 0px;
+
+}
+
+.content_port{
+    width: 920px;
+    height: auto;
+    margin: 0 auto;
+    padding: 15px;
+    background-color: white;
+    border-radius: 50px 0px;
+
+}
+
+.box-image{
+    float: left;
+    padding: 15px;
+}
+
+.box-sobre{
+    padding:  15px;
+    margin-left: 15px;
+    
+}
+
+.titulo-sobre{
+    color: #0066CC;
+    text-decoration: underline;
+}
+
+.linkedin-link {
+    position: relative;
+    display: inline-block;
+}
+
+.img_in {
+    width: 30px;
+    position: absolute;
+    left: 100px;
+    bottom: 15px;
+    transition: opacity 0.3s ease;
+}
+
+.img_in.hover {
+    opacity: 0;
+}
+
+.linkedin-link:hover .img_in.default {
+    opacity: 0;
+}
+
+.linkedin-link:hover .img_in.hover {
+    opacity: 1;
+}
+
+
+/*
+****** FOOTER ******
+*/
+
+.footer{
+    background-color: white;
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+}
+
+/*
+****** formulario ******
+*/
+
+.btn_reset{
+    width: 80px;
+    background-color:#0066CC;
+    border: blue 1px solid;
+    border-radius: 40px 1px 40px 1px;
+    color:white;
+    cursor:pointer;
+
+}
+
+.btn_submit{
+    width: 80px;    
+    background-color:#0066CC;
+    border: blue 1px solid;
+    border-radius: 40px 1px 40px 1px;
+    color:white;
+    cursor:pointer;
+
+}
